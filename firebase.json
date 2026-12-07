@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hw3-messenger-thuong-2026",
+          "appId": "1:30227887820:android:42327433263e33aff47469",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hw3-messenger-thuong-2026",
+          "configurations": {
+            "android": "1:30227887820:android:42327433263e33aff47469",
+            "web": "1:30227887820:web:e6f08d607e47321af47469"
+          }
+        }
+      }
+    }
+  }
+}
